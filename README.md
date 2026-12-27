@@ -47,14 +47,6 @@ TempMailOTP/
 ├── go.mod                          # Go 1.22 module file
 ├── LICENSE                         # MIT License
 └── README.md                       # Documentation
-```
-
----
-
-## Automated GitHub Releases
-
-This repo includes a GitHub Actions workflow (`.github/workflows/release.yml`) that runs `go test` and compiles `TempMailOTP.exe` automatically whenever you push a version tag:
-
 ```bash
 git tag v1.0.0
 git push origin v1.0.0
